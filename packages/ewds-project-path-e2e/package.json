@@ -12,7 +12,7 @@
     "@intelligent/ewds-client": "workspace:*",
     "@intelligent/mocks": "workspace:*",
     "@intelligent/module-template": "workspace:*",
-    "@nestjs/common": "^12.6.0",
+    "@nestjs/common": "^12.6.3",
     "reflect-metadata": "^0.2.2"
   },
   "devDependencies": {

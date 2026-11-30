@@ -696,8 +696,8 @@ importers:
         specifier: ^12.6.3
         version: 12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.6.3)(rxjs@7.8.2)
       '@temporalio/activity':
-        specifier: ^1.26.0
-        version: 1.26.0(long@5.3.2)(protobufjs@8.8.1)
+        specifier: ^1.27.0
+        version: 1.27.0(long@5.3.2)(protobufjs@8.8.1)
       '@temporalio/client':
         specifier: ^1.26.0
         version: 1.26.0(long@5.3.2)(protobufjs@8.8.1)
@@ -3095,8 +3095,22 @@ packages:
       long: ^5.3.2
       protobufjs: ^8.7.1
 
+  '@temporalio/activity@1.27.0':
+    resolution: {integrity: sha512-XlyrBWAGu+Xa3dNCGsjYU9eH3GT0rW1V2NMURkZVLdOwjzeFD9QeqBzNYTJ0/kkDlRfmdWjuRQyRr2gfHpvxig==}
+    engines: {node: '>= 20.3.0'}
+    peerDependencies:
+      long: ^5.3.2
+      protobufjs: ^8.7.1
+
   '@temporalio/client@1.26.0':
     resolution: {integrity: sha512-01hNfP6m6bjlut/huL6oCJ8czAMXm3jWKriLnEoLmnh5RzU6AEuqzbw77dmNDF3lQiZaFeY++lCKjSig4IVd9A==}
+    engines: {node: '>= 20.3.0'}
+    peerDependencies:
+      long: ^5.3.2
+      protobufjs: ^8.7.1
+
+  '@temporalio/client@1.27.0':
+    resolution: {integrity: sha512-g8N1HuljyaJb1mHAJRX8XOcVX1d8AxjpnZ4GqUrlu7Ltwb/OXDU4HuynuC/UaIWUGPaXjxnoBHKy3JyTIpPT7Q==}
     engines: {node: '>= 20.3.0'}
     peerDependencies:
       long: ^5.3.2
@@ -11425,11 +11439,28 @@ snapshots:
       long: 5.3.2
       protobufjs: 8.8.1
 
+  '@temporalio/activity@1.27.0(long@5.3.2)(protobufjs@8.8.1)':
+    dependencies:
+      '@temporalio/client': 1.27.0(long@5.3.2)(protobufjs@8.8.1)
+      '@temporalio/common': 1.27.0(long@5.3.2)(protobufjs@8.8.1)
+      long: 5.3.2
+      protobufjs: 8.8.1
+
   '@temporalio/client@1.26.0(long@5.3.2)(protobufjs@8.8.1)':
     dependencies:
       '@grpc/grpc-js': 1.14.7
       '@temporalio/common': 1.26.0(long@5.3.2)(protobufjs@8.8.1)
       '@temporalio/proto': 1.26.0
+      long: 5.3.2
+      nexus-rpc: 0.0.3
+      protobufjs: 8.8.1
+      uuid: 14.0.3
+
+  '@temporalio/client@1.27.0(long@5.3.2)(protobufjs@8.8.1)':
+    dependencies:
+      '@grpc/grpc-js': 1.14.7
+      '@temporalio/common': 1.27.0(long@5.3.2)(protobufjs@8.8.1)
+      '@temporalio/proto': 1.27.0
       long: 5.3.2
       nexus-rpc: 0.0.3
       protobufjs: 8.8.1

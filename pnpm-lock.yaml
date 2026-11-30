@@ -705,8 +705,8 @@ importers:
         specifier: ^1.26.0
         version: 1.26.0(@swc/helpers@0.5.24)(lightningcss@1.33.0)(long@5.3.2)(protobufjs@8.8.1)
       '@temporalio/workflow':
-        specifier: ^1.26.0
-        version: 1.26.0(long@5.3.2)(protobufjs@8.8.1)
+        specifier: ^1.27.0
+        version: 1.27.0(long@5.3.2)(protobufjs@8.8.1)
       pg:
         specifier: ^8.16.3
         version: 8.23.1
@@ -3109,6 +3109,13 @@ packages:
       long: ^5.3.2
       protobufjs: ^8.7.1
 
+  '@temporalio/common@1.27.0':
+    resolution: {integrity: sha512-XzqCXT+P4ioFfVxK0VcDB8CfWiTw286kP23jlYXZWJC3LCKQKVezyp0aWT4ePcxhuKwidTXzalE6Ygc3RttWQA==}
+    engines: {node: '>= 20.3.0'}
+    peerDependencies:
+      long: ^5.3.2
+      protobufjs: ^8.7.1
+
   '@temporalio/core-bridge@1.26.0':
     resolution: {integrity: sha512-O2vtTOtFkHyl4YQwmUZni63HGlTUxOVoiZNRTZezaygMXG3LJw0dMap4+qCMponkBOiV8Z6qkrGNnShslqYC5g==}
     engines: {node: '>= 20.3.0'}
@@ -3127,6 +3134,10 @@ packages:
     resolution: {integrity: sha512-hrYoXs/b3W7u+PvuK6qB2Cvb/TZv1AxKJn9Rj4YCeQsemWknZ3a4+2FICRuGxwB6bR0qsoVFf5uKQOPtouyDCw==}
     engines: {node: '>= 20.3.0'}
 
+  '@temporalio/proto@1.27.0':
+    resolution: {integrity: sha512-bkXsct+Nxjb0aqvl18OZh4e4IXRvwWjsvTsLY8xSVTCu3+9JMXI4HobWEKLcn2ukfgyb3fp5JTKdqGxbgFa9vg==}
+    engines: {node: '>= 20.3.0'}
+
   '@temporalio/worker@1.26.0':
     resolution: {integrity: sha512-X6xdDzBtPNBfP7wdl2PWaWov4wmMtzBLb6PAQYQmOmupPVBZSTajLUi9wP+Fz0s1sqFvUQamY02QaQ3TJysrRA==}
     engines: {node: '>= 20.3.0'}
@@ -3136,6 +3147,13 @@ packages:
 
   '@temporalio/workflow@1.26.0':
     resolution: {integrity: sha512-wa5SYoxn4qNVOtNaP6D7QPzyifg8KX6rzTkmE9oIqAqF5uxPgCgv1BbIIRq8Iu7Z0AH/mkkUCGwhwirdcmQwhA==}
+    engines: {node: '>= 20.3.0'}
+    peerDependencies:
+      long: ^5.3.2
+      protobufjs: ^8.7.1
+
+  '@temporalio/workflow@1.27.0':
+    resolution: {integrity: sha512-y3epp0LHmhqv15JbsXQhYpX3PRxKwoQkyUuTiku4lTZNhzt+mCUhpSOS3v6f/0UQc/hRTP5y/ECgaX2i6Bcjzg==}
     engines: {node: '>= 20.3.0'}
     peerDependencies:
       long: ^5.3.2
@@ -5941,6 +5959,10 @@ packages:
     resolution: {integrity: sha512-U4N8FgzmWxc8k1VH8Kr6lQg18U7Fjvby6wXHVRX/ZZ7IwWbRMgrRbP0Wrb5q5NVinryp4SQampHKdvtecItxUg==}
     engines: {node: 20 || >=22}
 
+  lru-cache@11.5.4:
+    resolution: {integrity: sha512-B8nJCTi8JuSaDBg0tBdnImV6j5O2CXaqKfdj24ZTCFbyivN8KZ2Z+RL3aHjwJAfLutD9cNnObG4SIgW4gMufiw==}
+    engines: {node: 20 || >=22}
+
   lru-cache@5.1.1:
     resolution: {integrity: sha512-KpNARQA3Iwv+jTA0utUVVbrh+Jlrr1Fv0e56GGzAFOXN7dk/FviaDW8LHmK52DlcH4WP2n6gI8vN1aesBFgo9w==}
 
@@ -7508,11 +7530,11 @@ packages:
     resolution: {integrity: sha512-LgO3D9yZJjApUiuUfl9iFAwrtaX4+lok3wJIqttGoKCHlWUqHqbQpnxCf82L8FjgKsh4iGo78hqJwgL8F6To2A==}
     engines: {node: '>=14.0.0'}
 
-  tldts-core@7.6.2:
-    resolution: {integrity: sha512-/ZG+gignPzfgtpWNnbS7AKcU1ptt9jDqhIlr7vHOaw/Psz6HjXyB2CeFS3RrUGYwER/Q4F6IS8+9rZuYfRUz+Q==}
+  tldts-core@7.6.4:
+    resolution: {integrity: sha512-QywQ9lgQyZMuc3NVlqmuxHOhlwirSdvgD/vDLvX8dZYcYgy1cdri5rY/TXDHcF4J3VBSdJLcJNIJI6zGJ7jE+w==}
 
-  tldts@7.6.2:
-    resolution: {integrity: sha512-IylRLICacWmPVf5tQIOvKkZzf2Vp8qJT3bAZox+3bWXj5P/pn45PC1a9l86loP7D/ywbSt/h/NnyIoR0fg4utA==}
+  tldts@7.6.4:
+    resolution: {integrity: sha512-wp+ZdvQyov404xynNcjbXoJyeGM28W/aCwMmry/rJ+Y0SsObukJYkWwuxWGbNpIjeqMaEbNUtXPNtPPfI5cTFA==}
     hasBin: true
 
   to-regex-range@5.0.1:
@@ -7664,8 +7686,8 @@ packages:
     resolution: {integrity: sha512-EvRlUt/QqAEvXdQeRMYUfwOQsfzpDztykrG2owGEE/rBOBoYv9uF39ZzsNDh4lTFHhTr2XOZjKkYgueD12ZmGA==}
     engines: {node: '>=18.17'}
 
-  undici@8.13.1:
-    resolution: {integrity: sha512-Kt7EaPjh0s93lJH/PmW3d5rhkcpUa6fS3jqZ7+YGxNd9L7Xy/i827xe4C2uhhq+pJebM4tQOl5AgHmW11G5Skg==}
+  undici@8.14.0:
+    resolution: {integrity: sha512-MqM6wqORYo0jb1WFUwFKZTFWFz6VeBMPj9op5Hq+RvlrQjISQCyLEfx5+/iqOLWC/LL1HliJ5t0NP1BgYpXeVQ==}
     engines: {node: '>=22.19.0'}
 
   unicode-canonical-property-names-ecmascript@2.0.1:
@@ -11413,6 +11435,14 @@ snapshots:
       nexus-rpc: 0.0.3
       protobufjs: 8.8.1
 
+  '@temporalio/common@1.27.0(long@5.3.2)(protobufjs@8.8.1)':
+    dependencies:
+      '@temporalio/proto': 1.27.0
+      long: 5.3.2
+      ms: 3.0.0-canary.202508261828
+      nexus-rpc: 0.0.3
+      protobufjs: 8.8.1
+
   '@temporalio/core-bridge@1.26.0(long@5.3.2)(protobufjs@8.8.1)':
     dependencies:
       '@grpc/grpc-js': 1.14.7
@@ -11430,6 +11460,11 @@ snapshots:
       protobufjs: 8.8.1
 
   '@temporalio/proto@1.26.0':
+    dependencies:
+      long: 5.3.2
+      protobufjs: 8.8.1
+
+  '@temporalio/proto@1.27.0':
     dependencies:
       long: 5.3.2
       protobufjs: 8.8.1
@@ -11480,6 +11515,14 @@ snapshots:
     dependencies:
       '@temporalio/common': 1.26.0(long@5.3.2)(protobufjs@8.8.1)
       '@temporalio/proto': 1.26.0
+      long: 5.3.2
+      nexus-rpc: 0.0.3
+      protobufjs: 8.8.1
+
+  '@temporalio/workflow@1.27.0(long@5.3.2)(protobufjs@8.8.1)':
+    dependencies:
+      '@temporalio/common': 1.27.0(long@5.3.2)(protobufjs@8.8.1)
+      '@temporalio/proto': 1.27.0
       long: 5.3.2
       nexus-rpc: 0.0.3
       protobufjs: 8.8.1
@@ -14219,12 +14262,12 @@ snapshots:
       decimal.js: 10.6.0
       html-encoding-sniffer: 7.0.0
       is-potential-custom-element-name: 1.0.1
-      lru-cache: 11.5.3
+      lru-cache: 11.5.4
       parse5: 8.1.1
       parse5-parser-stream: 8.1.1
       saxes: 6.0.0
       tough-cookie: 6.1.0
-      undici: 8.13.1
+      undici: 8.14.0
       w3c-xmlserializer: 6.0.0
       webidl-conversions: 8.0.1
       whatwg-mimetype: 5.0.0
@@ -14485,6 +14528,9 @@ snapshots:
   lru-cache@10.4.3: {}
 
   lru-cache@11.5.3: {}
+
+  lru-cache@11.5.4:
+    optional: true
 
   lru-cache@5.1.1:
     dependencies:
@@ -16108,12 +16154,12 @@ snapshots:
 
   tinyrainbow@3.2.0: {}
 
-  tldts-core@7.6.2:
+  tldts-core@7.6.4:
     optional: true
 
-  tldts@7.6.2:
+  tldts@7.6.4:
     dependencies:
-      tldts-core: 7.6.2
+      tldts-core: 7.6.4
     optional: true
 
   to-regex-range@5.0.1:
@@ -16130,7 +16176,7 @@ snapshots:
 
   tough-cookie@6.1.0:
     dependencies:
-      tldts: 7.6.2
+      tldts: 7.6.4
     optional: true
 
   tr46@0.0.3: {}
@@ -16301,7 +16347,7 @@ snapshots:
 
   undici@6.29.1: {}
 
-  undici@8.13.1:
+  undici@8.14.0:
     optional: true
 
   unicode-canonical-property-names-ecmascript@2.0.1: {}

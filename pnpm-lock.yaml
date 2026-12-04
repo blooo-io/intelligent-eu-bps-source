@@ -702,8 +702,8 @@ importers:
         specifier: ^1.26.0
         version: 1.26.0(long@5.3.2)(protobufjs@8.8.1)
       '@temporalio/worker':
-        specifier: ^1.26.0
-        version: 1.26.0(@swc/helpers@0.5.24)(lightningcss@1.33.0)(long@5.3.2)(protobufjs@8.8.1)
+        specifier: ^1.27.0
+        version: 1.27.0(@swc/helpers@0.5.24)(lightningcss@1.33.0)(long@5.3.2)(protobufjs@8.8.1)
       '@temporalio/workflow':
         specifier: ^1.27.0
         version: 1.27.0(long@5.3.2)(protobufjs@8.8.1)
@@ -3133,13 +3133,6 @@ packages:
     resolution: {integrity: sha512-+PmQX0PiAYPMeVYe237LJAYvOMYW1j2rH5YROyS3b4CTVJum34HfRvKvAzozHAQG0TnHNdUfY9nCeUyRAs//cw==}
     engines: {node: '>=14.16'}
 
-  '@temporalio/activity@1.26.0':
-    resolution: {integrity: sha512-j0/yL0PDasvbOuIH571c1rr1n+xsm0BnGX0dl/G+lpWRurxyojCCJmZG9FF472x8xUON6WWequ2qOGquw0gb8A==}
-    engines: {node: '>= 20.3.0'}
-    peerDependencies:
-      long: ^5.3.2
-      protobufjs: ^8.7.1
-
   '@temporalio/activity@1.27.0':
     resolution: {integrity: sha512-XlyrBWAGu+Xa3dNCGsjYU9eH3GT0rW1V2NMURkZVLdOwjzeFD9QeqBzNYTJ0/kkDlRfmdWjuRQyRr2gfHpvxig==}
     engines: {node: '>= 20.3.0'}
@@ -3175,15 +3168,15 @@ packages:
       long: ^5.3.2
       protobufjs: ^8.7.1
 
-  '@temporalio/core-bridge@1.26.0':
-    resolution: {integrity: sha512-O2vtTOtFkHyl4YQwmUZni63HGlTUxOVoiZNRTZezaygMXG3LJw0dMap4+qCMponkBOiV8Z6qkrGNnShslqYC5g==}
+  '@temporalio/core-bridge@1.27.0':
+    resolution: {integrity: sha512-a75lnAu12DCpb5CMpMyrfnH/f5FOM2VR/XbbKoqwA9WrSbiVpwqmaO8IVubQeC+aIpsLwP/y/z2Wwq+DZTwZqw==}
     engines: {node: '>= 20.3.0'}
     peerDependencies:
       long: ^5.3.2
       protobufjs: ^8.7.1
 
-  '@temporalio/nexus@1.26.0':
-    resolution: {integrity: sha512-Tj44f+H+hNQl3lgrLAduv17Nv3bcPXj4i1hN6wv3C+ZPjFbklD5sroN6gMHK6bzlEqGSR9s5UInjbfE4if8J9w==}
+  '@temporalio/nexus@1.27.0':
+    resolution: {integrity: sha512-hRUgcqkv8odAlgBngIagCxiBDn7b26WrwnYNBMG6tBTBNDSCnWlg0OKx3b2hj4iX+sz78EmtG7uoah4WCel4gQ==}
     engines: {node: '>= 20.3.0'}
     peerDependencies:
       long: ^5.3.2
@@ -3197,15 +3190,8 @@ packages:
     resolution: {integrity: sha512-bkXsct+Nxjb0aqvl18OZh4e4IXRvwWjsvTsLY8xSVTCu3+9JMXI4HobWEKLcn2ukfgyb3fp5JTKdqGxbgFa9vg==}
     engines: {node: '>= 20.3.0'}
 
-  '@temporalio/worker@1.26.0':
-    resolution: {integrity: sha512-X6xdDzBtPNBfP7wdl2PWaWov4wmMtzBLb6PAQYQmOmupPVBZSTajLUi9wP+Fz0s1sqFvUQamY02QaQ3TJysrRA==}
-    engines: {node: '>= 20.3.0'}
-    peerDependencies:
-      long: ^5.3.2
-      protobufjs: ^8.7.1
-
-  '@temporalio/workflow@1.26.0':
-    resolution: {integrity: sha512-wa5SYoxn4qNVOtNaP6D7QPzyifg8KX6rzTkmE9oIqAqF5uxPgCgv1BbIIRq8Iu7Z0AH/mkkUCGwhwirdcmQwhA==}
+  '@temporalio/worker@1.27.0':
+    resolution: {integrity: sha512-gF5/3K2D0SLCpiNlic/ihS9KZmq9iDPP8uDBH4ByNy39Xdetmqzda2Sg7EzFujPUAsE0Z0b8YeLaylrQQFDbtA==}
     engines: {node: '>= 20.3.0'}
     peerDependencies:
       long: ^5.3.2
@@ -3379,6 +3365,9 @@ packages:
 
   '@types/estree@1.0.10':
     resolution: {integrity: sha512-lTyOMnOcmRBzdCv6/4zUZCrEhV0xrqQiUZBZtVcbmLHBXKLnN8q89v/wKRF/Q0HbwVsqbIG3o5HDoFl9sduM+g==}
+
+  '@types/estree@1.0.11':
+    resolution: {integrity: sha512-YBdNe5JcjYR0sPhJW1QIeRCmI11YhYvaRuGCs9+WCeTTb+Yhb2BE2XMe5/wAqF10FK5g3+q1PDhQABfT7aX0gg==}
 
   '@types/express-serve-static-core@5.1.3':
     resolution: {integrity: sha512-dPfW8NFiOF4wOHc7+N/QSxlY9cfSsenewGbAz8C8U/MULPd/YZ27LvJUIlzaXie7e6Ove9YunJGgC9tbHD2cKw==}
@@ -4086,8 +4075,8 @@ packages:
   base64-js@1.5.1:
     resolution: {integrity: sha512-AKpaYlHn8t4SVbOHCy+b5+KKgvR4vrsD8vbvrbiQJps7fKDTkjkDry6ji0rUJjC0kzbNePLwzxq8iypo41qeWA==}
 
-  baseline-browser-mapping@2.11.39:
-    resolution: {integrity: sha512-Q9buOYhr2ggrEZpImICecZTJHCCd8yXkRUokFlUEQ8uiD6oP82F4W4jWnhOHZYV+wlvrC51V7Wy0ULyWjil5Wg==}
+  baseline-browser-mapping@2.11.41:
+    resolution: {integrity: sha512-yjL/sZCpbpL0ocwmrUe1YFUelyMcifcByF4UYCBDyubFXQRs3lUjo9VoPKdjoFFhmzLAAGNJb1GBBCQJ6B4eyg==}
     engines: {node: '>=6.0.0'}
     hasBin: true
 
@@ -4194,8 +4183,8 @@ packages:
   camel-case@4.1.2:
     resolution: {integrity: sha512-gxGWBrTT1JuMx6R+o5PTXMmUnhnVzLQ9SNutD4YqKtI6ap897t3tKECYla6gCWEkplXnlNybEkZg9GEGxKFCgw==}
 
-  caniuse-lite@1.0.30001826:
-    resolution: {integrity: sha512-wTB+9tIbLro/BCXwLuNV1meHE4L9dS6dArMDwgYfNBPMYScqClHyGunhkCSDtHhe/69Xl0sHlKgBVZ+fNsYtWA==}
+  caniuse-lite@1.0.30001829:
+    resolution: {integrity: sha512-FeVvlaVr3r+cdHIYXyZhtVkqroSYjYaoNxItxQNjusurUE+IqODawDsbzk02HJgi2RdKiaGGFm+EKbXku+yITg==}
 
   capital-case@1.0.4:
     resolution: {integrity: sha512-ds37W8CytHgwnhGGTi88pcPyR15qoNkOpYwmMMfnWqqWgESapLqvDx6huFjQ5vqWSn2Z06173XNA7LtMOeUh1A==}
@@ -4769,8 +4758,8 @@ packages:
     engines: {node: '>=0.12.18'}
     hasBin: true
 
-  electron-to-chromium@1.5.492:
-    resolution: {integrity: sha512-4uMs7omhajKiud0GqALLTazS/zyvHLTLmDWVTR+e6BnyJo5bSNrph/JoRWEFJJmY75ct9hCiSGsbFF9fLe5gDw==}
+  electron-to-chromium@1.5.495:
+    resolution: {integrity: sha512-dZcmtNbDI5oeT9uP9Z+D7h/H5C1mvBewDTLgZgo9WgyPmqOXSt2cmoCK99evPygUOn9lyXZ4w0Eb8APrkBjqBA==}
 
   elkjs@0.12.2:
     resolution: {integrity: sha512-YC42gyUwsOeKWB/EVTr1abEnNhDEoz+qeLshCBufNW0qrJPcxk+/s1lih4Sbke4BOgjficJGvJ2D9jL/QTC/ew==}
@@ -4795,8 +4784,8 @@ packages:
   encoding@0.1.13:
     resolution: {integrity: sha512-ETBauow1T35Y/WZMkio9jiM0Z5xjHHmJ4XmjZOq1l/dXz3lr2sRn87nJy20RupqSh1F2m3HHPSp8ShIPQJrJ3A==}
 
-  enhanced-resolve@5.27.0:
-    resolution: {integrity: sha512-Do6BB2xzlcc/odFg+XEYyneAx4T/WfywO71yw9ePS2tVfRsf7JVR4mUeELadIeHzixkzbG5DpluiEFPi2WGfYQ==}
+  enhanced-resolve@5.27.1:
+    resolution: {integrity: sha512-QnT3ioXm47iCbUZ4yz+I04XStINU9hslvd0XuifFqp9VjkEP3tOAhmhfbRCn4W5uFlpP76XqzFh4eQ8wRGRWMQ==}
     engines: {node: '>=10.13.0'}
 
   entities@7.0.1:
@@ -5261,8 +5250,8 @@ packages:
   header-case@2.0.4:
     resolution: {integrity: sha512-H/vuk5TEEVZwrR0lp2zed9OCo1uAILMlx0JEMgC26rzyJJ3N1v6XkwHHXJQdR2doSjcGPM6OKPYoJgf0plJ11Q==}
 
-  heap-js@2.7.1:
-    resolution: {integrity: sha512-EQfezRg0NCZGNlhlDR3Evrw1FVL2G3LhU7EgPoxufQKruNBSYA8MiRPHeWbU+36o+Fhel0wMwM+sLEiBAlNLJA==}
+  heap-js@2.7.3:
+    resolution: {integrity: sha512-vSeC58QEzdcmDijzh+YIqE7wdBW1N8nvIhu8sRqc6y4RHu6fooNSu1vQZBn3m0oauhEC50n/dsExYusahhjtbA==}
     engines: {node: '>=10.0.0'}
 
   helmet@8.3.0:
@@ -6369,8 +6358,8 @@ packages:
   node-int64@0.4.0:
     resolution: {integrity: sha512-O5lz91xSOeoXP6DulyHfllpq+Eg00MWitZIbtPfoSEvqIHdl5gfcY6hYzDWnj0qD5tz52PI08u9qUvSVeUBeHw==}
 
-  node-releases@2.0.65:
-    resolution: {integrity: sha512-PfvofsGQ+MiOQIPkX9fU8ELUWmy5zL74CdQaph/ismKszfFkfwXaw0cGiwbwym2hT9k5+mdyl8O5WQ1MD8EHmA==}
+  node-releases@2.0.66:
+    resolution: {integrity: sha512-uSMWN9/XtWzxaE0d9ZNHe00Hda6028AXH3WRjTsK71neiPCSeL5nGSD9MXTQX/6Qx0k7Op1AyyinmIUw9fBzrg==}
     engines: {node: '>=18'}
 
   node-sarif-builder@2.0.3:
@@ -7356,6 +7345,10 @@ packages:
 
   source-map-js@1.2.4:
     resolution: {integrity: sha512-J7ZjMvHd9O1fcT/5V09QWaaSl2BbWx3F6O08spde82Namf9UB0GxRVIPiNbVsdKkoizHiSpTodo3vp2bAy91MA==}
+    engines: {node: '>=6.0.0'}
+
+  source-map-js@1.3.0:
+    resolution: {integrity: sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==}
     engines: {node: '>=6.0.0'}
 
   source-map-loader@5.0.0:
@@ -11526,13 +11519,6 @@ snapshots:
     dependencies:
       defer-to-connect: 2.0.1
 
-  '@temporalio/activity@1.26.0(long@5.3.2)(protobufjs@8.8.1)':
-    dependencies:
-      '@temporalio/client': 1.26.0(long@5.3.2)(protobufjs@8.8.1)
-      '@temporalio/common': 1.26.0(long@5.3.2)(protobufjs@8.8.1)
-      long: 5.3.2
-      protobufjs: 8.8.1
-
   '@temporalio/activity@1.27.0(long@5.3.2)(protobufjs@8.8.1)':
     dependencies:
       '@temporalio/client': 1.27.0(long@5.3.2)(protobufjs@8.8.1)
@@ -11576,18 +11562,18 @@ snapshots:
       nexus-rpc: 0.0.3
       protobufjs: 8.8.1
 
-  '@temporalio/core-bridge@1.26.0(long@5.3.2)(protobufjs@8.8.1)':
+  '@temporalio/core-bridge@1.27.0(long@5.3.2)(protobufjs@8.8.1)':
     dependencies:
       '@grpc/grpc-js': 1.14.7
-      '@temporalio/common': 1.26.0(long@5.3.2)(protobufjs@8.8.1)
+      '@temporalio/common': 1.27.0(long@5.3.2)(protobufjs@8.8.1)
       long: 5.3.2
       protobufjs: 8.8.1
 
-  '@temporalio/nexus@1.26.0(long@5.3.2)(protobufjs@8.8.1)':
+  '@temporalio/nexus@1.27.0(long@5.3.2)(protobufjs@8.8.1)':
     dependencies:
-      '@temporalio/client': 1.26.0(long@5.3.2)(protobufjs@8.8.1)
-      '@temporalio/common': 1.26.0(long@5.3.2)(protobufjs@8.8.1)
-      '@temporalio/proto': 1.26.0
+      '@temporalio/client': 1.27.0(long@5.3.2)(protobufjs@8.8.1)
+      '@temporalio/common': 1.27.0(long@5.3.2)(protobufjs@8.8.1)
+      '@temporalio/proto': 1.27.0
       long: 5.3.2
       nexus-rpc: 0.0.3
       protobufjs: 8.8.1
@@ -11602,18 +11588,18 @@ snapshots:
       long: 5.3.2
       protobufjs: 8.8.1
 
-  '@temporalio/worker@1.26.0(@swc/helpers@0.5.24)(lightningcss@1.33.0)(long@5.3.2)(protobufjs@8.8.1)':
+  '@temporalio/worker@1.27.0(@swc/helpers@0.5.24)(lightningcss@1.33.0)(long@5.3.2)(protobufjs@8.8.1)':
     dependencies:
       '@grpc/grpc-js': 1.14.7
       '@swc/core': 1.16.22(@swc/helpers@0.5.24)
-      '@temporalio/activity': 1.26.0(long@5.3.2)(protobufjs@8.8.1)
-      '@temporalio/client': 1.26.0(long@5.3.2)(protobufjs@8.8.1)
-      '@temporalio/common': 1.26.0(long@5.3.2)(protobufjs@8.8.1)
-      '@temporalio/core-bridge': 1.26.0(long@5.3.2)(protobufjs@8.8.1)
-      '@temporalio/nexus': 1.26.0(long@5.3.2)(protobufjs@8.8.1)
-      '@temporalio/proto': 1.26.0
-      '@temporalio/workflow': 1.26.0(long@5.3.2)(protobufjs@8.8.1)
-      heap-js: 2.7.1
+      '@temporalio/activity': 1.27.0(long@5.3.2)(protobufjs@8.8.1)
+      '@temporalio/client': 1.27.0(long@5.3.2)(protobufjs@8.8.1)
+      '@temporalio/common': 1.27.0(long@5.3.2)(protobufjs@8.8.1)
+      '@temporalio/core-bridge': 1.27.0(long@5.3.2)(protobufjs@8.8.1)
+      '@temporalio/nexus': 1.27.0(long@5.3.2)(protobufjs@8.8.1)
+      '@temporalio/proto': 1.27.0
+      '@temporalio/workflow': 1.27.0(long@5.3.2)(protobufjs@8.8.1)
+      heap-js: 2.7.3
       long: 5.3.2
       memfs: 4.80.1
       nexus-rpc: 0.0.3
@@ -11643,14 +11629,6 @@ snapshots:
       - svgo
       - uglify-js
       - webpack-cli
-
-  '@temporalio/workflow@1.26.0(long@5.3.2)(protobufjs@8.8.1)':
-    dependencies:
-      '@temporalio/common': 1.26.0(long@5.3.2)(protobufjs@8.8.1)
-      '@temporalio/proto': 1.26.0
-      long: 5.3.2
-      nexus-rpc: 0.0.3
-      protobufjs: 8.8.1
 
   '@temporalio/workflow@1.27.0(long@5.3.2)(protobufjs@8.8.1)':
     dependencies:
@@ -11861,6 +11839,8 @@ snapshots:
   '@types/estree@0.0.39': {}
 
   '@types/estree@1.0.10': {}
+
+  '@types/estree@1.0.11': {}
 
   '@types/express-serve-static-core@5.1.3':
     dependencies:
@@ -12120,7 +12100,7 @@ snapshots:
       '@vue/shared': 3.5.44
       entities: 7.0.1
       estree-walker: 2.0.2
-      source-map-js: 1.2.4
+      source-map-js: 1.3.0
 
   '@vue/compiler-dom@3.5.44':
     dependencies:
@@ -12579,7 +12559,7 @@ snapshots:
 
   base64-js@1.5.1: {}
 
-  baseline-browser-mapping@2.11.39: {}
+  baseline-browser-mapping@2.11.41: {}
 
   bcp-47-match@2.0.3:
     optional: true
@@ -12646,10 +12626,10 @@ snapshots:
 
   browserslist@4.29.6:
     dependencies:
-      baseline-browser-mapping: 2.11.39
-      caniuse-lite: 1.0.30001826
-      electron-to-chromium: 1.5.492
-      node-releases: 2.0.65
+      baseline-browser-mapping: 2.11.41
+      caniuse-lite: 1.0.30001829
+      electron-to-chromium: 1.5.495
+      node-releases: 2.0.66
       update-browserslist-db: 1.4.0(browserslist@4.29.6)
 
   buffer-crc32@1.0.0: {}
@@ -12723,7 +12703,7 @@ snapshots:
       pascal-case: 3.1.2
       tslib: 2.9.1
 
-  caniuse-lite@1.0.30001826: {}
+  caniuse-lite@1.0.30001829: {}
 
   capital-case@1.0.4:
     dependencies:
@@ -13347,7 +13327,7 @@ snapshots:
 
   ejs@6.0.1: {}
 
-  electron-to-chromium@1.5.492: {}
+  electron-to-chromium@1.5.495: {}
 
   elkjs@0.12.2: {}
 
@@ -13366,7 +13346,7 @@ snapshots:
       iconv-lite: 0.6.3
     optional: true
 
-  enhanced-resolve@5.27.0:
+  enhanced-resolve@5.27.1:
     dependencies:
       graceful-fs: 4.2.12
       tapable: 2.3.4
@@ -13960,7 +13940,7 @@ snapshots:
       capital-case: 1.0.4
       tslib: 2.9.1
 
-  heap-js@2.7.1: {}
+  heap-js@2.7.3: {}
 
   helmet@8.3.0: {}
 
@@ -14261,7 +14241,7 @@ snapshots:
 
   is-reference@1.2.1:
     dependencies:
-      '@types/estree': 1.0.10
+      '@types/estree': 1.0.11
 
   is-regex@1.2.1:
     dependencies:
@@ -14996,7 +14976,7 @@ snapshots:
 
   node-int64@0.4.0: {}
 
-  node-releases@2.0.65: {}
+  node-releases@2.0.66: {}
 
   node-sarif-builder@2.0.3:
     dependencies:
@@ -16044,10 +16024,12 @@ snapshots:
 
   source-map-js@1.2.4: {}
 
+  source-map-js@1.3.0: {}
+
   source-map-loader@5.0.0(webpack@5.113.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(lightningcss@1.33.0)):
     dependencies:
       iconv-lite: 0.6.3
-      source-map-js: 1.2.4
+      source-map-js: 1.3.0
       webpack: 5.113.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(lightningcss@1.33.0)
 
   source-map-support@0.5.21:
@@ -16771,14 +16753,14 @@ snapshots:
 
   webpack@5.113.0(@swc/core@1.16.22(@swc/helpers@0.5.24))(lightningcss@1.33.0):
     dependencies:
-      '@types/estree': 1.0.10
+      '@types/estree': 1.0.11
       '@types/json-schema': 7.0.15
       '@webassemblyjs/ast': 1.14.1
       '@webassemblyjs/wasm-edit': 1.14.1
       '@webassemblyjs/wasm-parser': 1.14.1
       browserslist: 4.29.6
       chrome-trace-event: 1.0.4
-      enhanced-resolve: 5.27.0
+      enhanced-resolve: 5.27.1
       events: 3.3.0
       graceful-fs: 4.2.12
       mime-db: 1.54.0

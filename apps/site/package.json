@@ -16,7 +16,7 @@
     "test": "node ./scripts/build-openapi.mjs && node ./scripts/sync-architecture.mjs && node --test site.test.mjs scripts/package-pages.test.mjs scripts/sync-architecture.test.mjs"
   },
   "devDependencies": {
-    "mermaid": "12.4.0",
+    "mermaid": "12.4.1",
     "vitepress": "^1.6.3",
     "vitepress-plugin-mermaid": "2.0.17",
     "yaml": "2.9.1"

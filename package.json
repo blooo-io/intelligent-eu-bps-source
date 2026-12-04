@@ -24,7 +24,7 @@
     "ajv": "^8.17.1",
     "ajv-formats": "^3.0.1",
     "openapi-typescript": "7",
-    "@playwright/test": "1.65.1"
+    "@playwright/test": "1.65.2"
   },
   "pnpm": {
     "overrides": {

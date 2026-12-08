@@ -45,15 +45,23 @@
   },
   "clients": [
     {
-      "clientId": "r2m-ui",
-      "name": "R2M member sign-in (OIDC, PKCE)",
+      "clientId": "r2m-web",
+      "name": "R2M member sign-in (OIDC, Authorization Code + PKCE S256)",
       "enabled": true,
-      "publicClient": true,
+      "publicClient": false,
       "bearerOnly": false,
       "standardFlowEnabled": true,
       "directAccessGrantsEnabled": false,
-      "redirectUris": [],
-      "webOrigins": [],
+      "redirectUris": [
+        "https://intelligent.r2m.cloud/auth/keycloak/callback",
+        "http://localhost:5173/auth/keycloak/callback",
+        "http://127.0.0.1:5173/auth/keycloak/callback"
+      ],
+      "webOrigins": [
+        "https://intelligent.r2m.cloud",
+        "http://localhost:5173",
+        "http://127.0.0.1:5173"
+      ],
       "attributes": {
         "pkce.code.challenge.method": "S256"
       },

@@ -56,6 +56,6 @@ Blooo hosts Keycloak; R2M operates the member part of the IdP. Member accounts a
 
 Reason: the Admin API client for R2M must be able to change its own login client (redirect URIs, PKCE settings). On `int`, that right would also reach `module-service` and the ops clients. On `members`, the same rights are confined to member accounts.
 
-- `r2m-ui` (public, Authorization Code + PKCE `S256`) and `r2m-user-admin` (confidential, client credentials, `realm-management` roles `manage-users`, `view-users`, `query-users`) are declared in `deploy/charts/keycloak-realms/realms/members-realm.json`.
+- `r2m-web` (confidential, Authorization Code + PKCE `S256`) and `r2m-user-admin` (confidential, client credentials, `realm-management` roles `manage-users`, `view-users`, `query-users`) are declared in `deploy/charts/keycloak-realms/realms/members-realm.json`.
 - The realm is imported from the `keycloak-realm-import` ConfigMap; no secret is stored in Git.
 - Realm `int` and the BPS contract are unchanged.

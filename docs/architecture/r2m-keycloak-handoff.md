@@ -16,7 +16,7 @@ Secrets are minted in OpenBao and shared **out of band** — never committed to 
 | Issuer | `https://auth.intelligent-eu-bp.blooo.dev/realms/members` |
 | Flow | Authorization Code + **PKCE** (S256) |
 | Client type | Public or confidential SPA/BFF (R2M choice) |
-| Suggested client id | `r2m-ui` (declared in `members-realm.json`, INT-473) |
+| Suggested client id | `r2m-web` (declared in `members-realm.json`, INT-473; same id as the client R2M already uses on `int`) |
 | Redirect URIs | Not yet declared: R2M must provide the HTTPS callback URIs per environment before login works |
 | Redirect URIs | R2M-owned HTTPS callbacks only |
 

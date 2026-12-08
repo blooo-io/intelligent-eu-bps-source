@@ -1,0 +1,117 @@
+{
+  "realm": "members",
+  "enabled": true,
+  "displayName": "INTELLIGENT Members (R2M)",
+  "loginTheme": "intelligent",
+  "registrationAllowed": false,
+  "loginWithEmailAllowed": true,
+  "duplicateEmailsAllowed": false,
+  "resetPasswordAllowed": true,
+  "editUsernameAllowed": false,
+  "sslRequired": "none",
+  "bruteForceProtected": true,
+  "permanentLockout": false,
+  "maxFailureWaitSeconds": 900,
+  "minimumQuickLoginWaitSeconds": 60,
+  "waitIncrementSeconds": 60,
+  "quickLoginCheckMilliSeconds": 1000,
+  "maxDeltaTimeSeconds": 43200,
+  "failureFactor": 5,
+  "smtpServer": {
+    "host": "mailpit.int-apps.svc.cluster.local",
+    "port": "1025",
+    "from": "noreply@dev.intelligent-eu-bp.blooo.dev",
+    "fromDisplayName": "Intelligent Billing & Payment (dev)",
+    "replyTo": "noreply@dev.intelligent-eu-bp.blooo.dev",
+    "replyToDisplayName": "Intelligent Billing & Payment (dev)",
+    "envelopeFrom": "",
+    "ssl": "false",
+    "starttls": "false",
+    "auth": "false",
+    "user": "",
+    "password": ""
+  },
+  "roles": {
+    "realm": [
+      {
+        "name": "member",
+        "description": "Billing community member"
+      },
+      {
+        "name": "manager",
+        "description": "Billing community manager"
+      }
+    ]
+  },
+  "clients": [
+    {
+      "clientId": "r2m-ui",
+      "name": "R2M member sign-in (OIDC, PKCE)",
+      "enabled": true,
+      "publicClient": true,
+      "bearerOnly": false,
+      "standardFlowEnabled": true,
+      "directAccessGrantsEnabled": false,
+      "redirectUris": [],
+      "webOrigins": [],
+      "attributes": {
+        "pkce.code.challenge.method": "S256"
+      },
+      "protocol": "openid-connect",
+      "protocolMappers": [
+        {
+          "name": "community_id",
+          "protocol": "openid-connect",
+          "protocolMapper": "oidc-usermodel-attribute-mapper",
+          "consentRequired": false,
+          "config": {
+            "user.attribute": "community_id",
+            "claim.name": "community_id",
+            "jsonType.label": "String",
+            "id.token.claim": "true",
+            "access.token.claim": "true",
+            "userinfo.token.claim": "true"
+          }
+        }
+      ]
+    },
+    {
+      "clientId": "r2m-user-admin",
+      "name": "R2M member administration (Admin API, members realm only)",
+      "enabled": true,
+      "publicClient": false,
+      "bearerOnly": false,
+      "standardFlowEnabled": false,
+      "directAccessGrantsEnabled": false,
+      "serviceAccountsEnabled": true,
+      "protocol": "openid-connect",
+      "defaultClientScopes": [
+        "web-origins",
+        "acr",
+        "profile",
+        "roles",
+        "email"
+      ],
+      "optionalClientScopes": [
+        "address",
+        "phone",
+        "offline_access",
+        "microprofile-jwt"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "username": "service-account-r2m-user-admin",
+      "enabled": true,
+      "serviceAccountClientId": "r2m-user-admin",
+      "clientRoles": {
+        "realm-management": [
+          "manage-users",
+          "view-users",
+          "query-users"
+        ]
+      }
+    }
+  ]
+}

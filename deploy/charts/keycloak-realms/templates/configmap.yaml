@@ -10,3 +10,5 @@ data:
 {{ .Files.Get "realms/int-realm.json" | indent 4 }}
   demo-realm.json: |
 {{ .Files.Get "realms/demo-realm.json" | indent 4 }}
+  members-realm.json: |
+{{ .Files.Get "realms/members-realm.json" | indent 4 }}

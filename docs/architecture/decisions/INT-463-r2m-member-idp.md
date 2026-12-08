@@ -49,3 +49,13 @@ Residual risk (documented B4): a compromised R2M CGW can assert any `actorId`. M
 ## Rationale
 
 After INT-455, humans no longer authenticate to BPS. Continuing to provision Keycloak users from AC-03 duplicated ownership with R2M and sent invites toward a removed portal. Aligning member IdP with R2M matches Actor mastery (INT-447) and the EWDS trust boundary.
+
+## Addendum (INT-473): members realm
+
+Blooo hosts Keycloak; R2M operates the member part of the IdP. Member accounts and the R2M OIDC clients live in a dedicated realm **`members`**, not in `int`. The `int` realm keeps `module-service` and the ops clients only.
+
+Reason: the Admin API client for R2M must be able to change its own login client (redirect URIs, PKCE settings). On `int`, that right would also reach `module-service` and the ops clients. On `members`, the same rights are confined to member accounts.
+
+- `r2m-ui` (public, Authorization Code + PKCE `S256`) and `r2m-user-admin` (confidential, client credentials, `realm-management` roles `manage-users`, `view-users`, `query-users`) are declared in `deploy/charts/keycloak-realms/realms/members-realm.json`.
+- The realm is imported from the `keycloak-realm-import` ConfigMap; no secret is stored in Git.
+- Realm `int` and the BPS contract are unchanged.

@@ -108,3 +108,47 @@ test("Keycloak Volt login theme packaging (INT-332)", async () => {
     /themes\/intelligent\/login\/resources\/css\/login\.css/,
   );
 });
+
+test("Members realm for R2M member sign-in and administration (INT-473)", async () => {
+  const raw = await readFile(
+    "deploy/charts/keycloak-realms/realms/members-realm.json",
+    "utf8",
+  );
+  const realm = JSON.parse(raw);
+  assert.equal(realm.realm, "members");
+  assert.equal(realm.loginTheme, "intelligent");
+  assert.equal(realm.registrationAllowed, false);
+  assert.equal(/"secret"\s*:/.test(raw), false);
+  assert.equal(/"credentials"\s*:/.test(raw), false);
+
+  const client = (id) => realm.clients.find((c) => c.clientId === id);
+  const ui = client("r2m-ui");
+  assert.equal(ui.publicClient, true);
+  assert.equal(ui.standardFlowEnabled, true);
+  assert.equal(ui.attributes["pkce.code.challenge.method"], "S256");
+  assert.equal(ui.directAccessGrantsEnabled, false);
+
+  const admin = client("r2m-user-admin");
+  assert.equal(admin.publicClient, false);
+  assert.equal(admin.serviceAccountsEnabled, true);
+  assert.equal(admin.standardFlowEnabled, false);
+  assert.equal(admin.directAccessGrantsEnabled, false);
+
+  const serviceUser = realm.users.find(
+    (u) => u.serviceAccountClientId === "r2m-user-admin",
+  );
+  assert.deepEqual(Object.keys(serviceUser.clientRoles), ["realm-management"]);
+  assert.deepEqual(serviceUser.clientRoles["realm-management"].sort(), [
+    "manage-users",
+    "query-users",
+    "view-users",
+  ]);
+  assert.equal(serviceUser.realmRoles, undefined);
+
+  const configmap = await readFile(
+    "deploy/charts/keycloak-realms/templates/configmap.yaml",
+    "utf8",
+  );
+  assert.match(configmap, /members-realm\.json: \|/);
+  assert.match(configmap, /realms\/members-realm\.json/);
+});

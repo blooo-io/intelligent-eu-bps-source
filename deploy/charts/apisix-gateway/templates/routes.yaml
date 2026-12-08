@@ -55,6 +55,7 @@ spec:
         paths:
           - /realms/int/protocol/openid-connect/token
           - /realms/demo/protocol/openid-connect/token
+          - /realms/members/protocol/openid-connect/token
       backends:
         - serviceName: keycloak
           servicePort: {{ .Values.backends.keycloak.port }}

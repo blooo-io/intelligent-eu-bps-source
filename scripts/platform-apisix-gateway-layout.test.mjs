@@ -34,6 +34,8 @@ test("gateway chart has webhook without OIDC; public /v1 withdrawn (INT-455)", a
   // INT-404 — token endpoint rate-limited ahead of the catch-all auth route.
   assert.match(routes, /keycloak-token/);
   assert.match(routes, /openid-connect\/token/);
+  // INT-473 — members realm token endpoint shares the same rate limit.
+  assert.match(routes, /\/realms\/members\/protocol\/openid-connect\/token/);
   assert.match(routes, /Values\.auth\.tokenRate\.rate/);
   // INT-170 / INT-171 — Keycloak KC_PROXY_HEADERS=forwarded needs RFC7239 Forwarded.
   assert.match(routes, /proxy-rewrite/);

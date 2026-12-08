@@ -4,6 +4,11 @@
 
 replicas: 1
 
+# INT-473 — roll the pod once so --import-realm creates the members realm
+# (import runs only at start; existing realms are not overwritten).
+podAnnotations:
+  blooo.dev/realm-import-rollout: "2026-12-08-int-473"
+
 image:
   repository: quay.io/keycloak/keycloak
   tag: "26.8.1"

@@ -30,6 +30,8 @@ test("Keycloak values use official image and secret refs only", async () => {
   const values = await readFile("deploy/platform/keycloak/values.yaml", "utf8");
   assert.match(values, /repository: quay\.io\/keycloak\/keycloak/);
   assert.match(values, /existingSecret: keycloak/);
+  // INT-473 — one rollout so --import-realm creates the members realm.
+  assert.match(values, /podAnnotations:\s*\n\s*blooo\.dev\/realm-import-rollout:/);
   assert.match(values, /name: keycloak-admin/);
   // INT-167 / INT-169 — start + import realms from ConfigMap.
   assert.match(values, /-\s*start/);

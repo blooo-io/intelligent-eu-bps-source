@@ -127,10 +127,11 @@ test("Members realm for R2M member sign-in and administration (INT-473)", async 
   assert.equal(ui.standardFlowEnabled, true);
   assert.equal(ui.attributes["pkce.code.challenge.method"], "S256");
   assert.equal(ui.directAccessGrantsEnabled, false);
-  assert.ok(
-    ui.redirectUris.includes("https://intelligent.r2m.cloud/auth/keycloak/callback"),
-  );
-  assert.ok(ui.redirectUris.every((u) => u.endsWith("/auth/keycloak/callback")));
+  assert.deepEqual(ui.redirectUris, [
+    "https://intelligent.r2m.cloud/auth/keycloak/callback",
+    "http://localhost:5173/auth/keycloak/callback",
+    "http://127.0.0.1:5173/auth/keycloak/callback",
+  ]);
 
   const admin = client("r2m-user-admin");
   assert.equal(admin.publicClient, false);

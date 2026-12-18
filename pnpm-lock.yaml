@@ -167,8 +167,8 @@ importers:
         specifier: workspace:*
         version: link:../module-template
       '@nestjs/common':
-        specifier: ^12.6.3
-        version: 12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)
+        specifier: ^12.7.0
+        version: 12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2)
       reflect-metadata:
         specifier: ^0.2.2
         version: 0.2.2
@@ -186,11 +186,11 @@ importers:
   packages/module-template:
     dependencies:
       '@nestjs/common':
-        specifier: ^12.6.3
-        version: 12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)
+        specifier: ^12.7.0
+        version: 12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2)
       '@nestjs/core':
-        specifier: ^12.6.3
-        version: 12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@12.6.3)(reflect-metadata@0.2.2)(rxjs@7.8.2)
+        specifier: ^12.7.0
+        version: 12.7.0(@nestjs/common@12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@12.7.0)(reflect-metadata@0.2.2)(rxjs@7.8.2)
       '@opentelemetry/api':
         specifier: ^1.10.0
         version: 1.10.0
@@ -254,14 +254,14 @@ importers:
         specifier: workspace:*
         version: link:../../packages/module-template
       '@nestjs/common':
-        specifier: ^12.6.3
-        version: 12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)
+        specifier: ^12.7.0
+        version: 12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2)
       '@nestjs/core':
-        specifier: ^12.6.3
-        version: 12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@12.6.3)(reflect-metadata@0.2.2)(rxjs@7.8.2)
+        specifier: ^12.7.0
+        version: 12.7.0(@nestjs/common@12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@12.7.0)(reflect-metadata@0.2.2)(rxjs@7.8.2)
       '@nestjs/platform-express':
-        specifier: ^12.6.3
-        version: 12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.6.3)(rxjs@7.8.2)
+        specifier: ^12.7.0
+        version: 12.7.0(@nestjs/common@12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.7.0)(rxjs@7.8.2)
       pg:
         specifier: ^8.16.3
         version: 8.23.1
@@ -294,14 +294,14 @@ importers:
         specifier: workspace:*
         version: link:../../packages/module-template
       '@nestjs/common':
-        specifier: ^12.6.3
-        version: 12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)
+        specifier: ^12.7.0
+        version: 12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2)
       '@nestjs/core':
-        specifier: ^12.6.3
-        version: 12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@12.6.3)(reflect-metadata@0.2.2)(rxjs@7.8.2)
+        specifier: ^12.7.0
+        version: 12.7.0(@nestjs/common@12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@12.7.0)(reflect-metadata@0.2.2)(rxjs@7.8.2)
       '@nestjs/platform-express':
-        specifier: ^12.6.3
-        version: 12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.6.3)(rxjs@7.8.2)
+        specifier: ^12.7.0
+        version: 12.7.0(@nestjs/common@12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.7.0)(rxjs@7.8.2)
       nats:
         specifier: ^2.29.3
         version: 2.29.3
@@ -359,14 +359,14 @@ importers:
         specifier: workspace:*
         version: link:../../packages/module-template
       '@nestjs/common':
-        specifier: ^12.6.3
-        version: 12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)
+        specifier: ^12.7.0
+        version: 12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2)
       '@nestjs/core':
-        specifier: ^12.6.3
-        version: 12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@12.6.3)(reflect-metadata@0.2.2)(rxjs@7.8.2)
+        specifier: ^12.7.0
+        version: 12.7.0(@nestjs/common@12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@12.7.0)(reflect-metadata@0.2.2)(rxjs@7.8.2)
       '@nestjs/platform-express':
-        specifier: ^12.6.3
-        version: 12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.6.3)(rxjs@7.8.2)
+        specifier: ^12.7.0
+        version: 12.7.0(@nestjs/common@12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.7.0)(rxjs@7.8.2)
       nats:
         specifier: ^2.29.3
         version: 2.29.3
@@ -414,14 +414,14 @@ importers:
         specifier: workspace:*
         version: link:../../packages/module-template
       '@nestjs/common':
-        specifier: ^12.6.3
-        version: 12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)
+        specifier: ^12.7.0
+        version: 12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2)
       '@nestjs/core':
-        specifier: ^12.6.3
-        version: 12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@12.6.3)(reflect-metadata@0.2.2)(rxjs@7.8.2)
+        specifier: ^12.7.0
+        version: 12.7.0(@nestjs/common@12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@12.7.0)(reflect-metadata@0.2.2)(rxjs@7.8.2)
       '@nestjs/platform-express':
-        specifier: ^12.6.3
-        version: 12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.6.3)(rxjs@7.8.2)
+        specifier: ^12.7.0
+        version: 12.7.0(@nestjs/common@12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.7.0)(rxjs@7.8.2)
       nats:
         specifier: ^2.29.3
         version: 2.29.3
@@ -457,14 +457,14 @@ importers:
         specifier: workspace:*
         version: link:../../packages/module-template
       '@nestjs/common':
-        specifier: ^12.6.3
-        version: 12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)
+        specifier: ^12.7.0
+        version: 12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2)
       '@nestjs/core':
-        specifier: ^12.6.3
-        version: 12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@12.6.3)(reflect-metadata@0.2.2)(rxjs@7.8.2)
+        specifier: ^12.7.0
+        version: 12.7.0(@nestjs/common@12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@12.7.0)(reflect-metadata@0.2.2)(rxjs@7.8.2)
       '@nestjs/platform-express':
-        specifier: ^12.6.3
-        version: 12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.6.3)(rxjs@7.8.2)
+        specifier: ^12.7.0
+        version: 12.7.0(@nestjs/common@12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.7.0)(rxjs@7.8.2)
       nats:
         specifier: ^2.29.3
         version: 2.29.3
@@ -512,14 +512,14 @@ importers:
         specifier: workspace:*
         version: link:../../packages/module-template
       '@nestjs/common':
-        specifier: ^12.6.3
-        version: 12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)
+        specifier: ^12.7.0
+        version: 12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2)
       '@nestjs/core':
-        specifier: ^12.6.3
-        version: 12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@12.6.3)(reflect-metadata@0.2.2)(rxjs@7.8.2)
+        specifier: ^12.7.0
+        version: 12.7.0(@nestjs/common@12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@12.7.0)(reflect-metadata@0.2.2)(rxjs@7.8.2)
       '@nestjs/platform-express':
-        specifier: ^12.6.3
-        version: 12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.6.3)(rxjs@7.8.2)
+        specifier: ^12.7.0
+        version: 12.7.0(@nestjs/common@12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.7.0)(rxjs@7.8.2)
       nats:
         specifier: ^2.29.3
         version: 2.29.3
@@ -555,14 +555,14 @@ importers:
         specifier: workspace:*
         version: link:../../packages/module-template
       '@nestjs/common':
-        specifier: ^12.6.3
-        version: 12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)
+        specifier: ^12.7.0
+        version: 12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2)
       '@nestjs/core':
-        specifier: ^12.6.3
-        version: 12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@12.6.3)(reflect-metadata@0.2.2)(rxjs@7.8.2)
+        specifier: ^12.7.0
+        version: 12.7.0(@nestjs/common@12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@12.7.0)(reflect-metadata@0.2.2)(rxjs@7.8.2)
       '@nestjs/platform-express':
-        specifier: ^12.6.3
-        version: 12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.6.3)(rxjs@7.8.2)
+        specifier: ^12.7.0
+        version: 12.7.0(@nestjs/common@12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.7.0)(rxjs@7.8.2)
       nats:
         specifier: ^2.29.3
         version: 2.29.3
@@ -604,14 +604,14 @@ importers:
         specifier: workspace:*
         version: link:../../packages/module-template
       '@nestjs/common':
-        specifier: ^12.6.3
-        version: 12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)
+        specifier: ^12.7.0
+        version: 12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2)
       '@nestjs/core':
-        specifier: ^12.6.3
-        version: 12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@12.6.3)(reflect-metadata@0.2.2)(rxjs@7.8.2)
+        specifier: ^12.7.0
+        version: 12.7.0(@nestjs/common@12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@12.7.0)(reflect-metadata@0.2.2)(rxjs@7.8.2)
       '@nestjs/platform-express':
-        specifier: ^12.6.3
-        version: 12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.6.3)(rxjs@7.8.2)
+        specifier: ^12.7.0
+        version: 12.7.0(@nestjs/common@12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.7.0)(rxjs@7.8.2)
       pg:
         specifier: ^8.16.3
         version: 8.23.1
@@ -644,14 +644,14 @@ importers:
         specifier: workspace:*
         version: link:../../packages/module-template
       '@nestjs/common':
-        specifier: ^12.6.3
-        version: 12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)
+        specifier: ^12.7.0
+        version: 12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2)
       '@nestjs/core':
-        specifier: ^12.6.3
-        version: 12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@12.6.3)(reflect-metadata@0.2.2)(rxjs@7.8.2)
+        specifier: ^12.7.0
+        version: 12.7.0(@nestjs/common@12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@12.7.0)(reflect-metadata@0.2.2)(rxjs@7.8.2)
       '@nestjs/platform-express':
-        specifier: ^12.6.3
-        version: 12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.6.3)(rxjs@7.8.2)
+        specifier: ^12.7.0
+        version: 12.7.0(@nestjs/common@12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.7.0)(rxjs@7.8.2)
       nats:
         specifier: ^2.29.3
         version: 2.29.3
@@ -687,14 +687,14 @@ importers:
         specifier: workspace:*
         version: link:../../packages/module-template
       '@nestjs/common':
-        specifier: ^12.6.3
-        version: 12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)
+        specifier: ^12.7.0
+        version: 12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2)
       '@nestjs/core':
-        specifier: ^12.6.3
-        version: 12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@12.6.3)(reflect-metadata@0.2.2)(rxjs@7.8.2)
+        specifier: ^12.7.0
+        version: 12.7.0(@nestjs/common@12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@12.7.0)(reflect-metadata@0.2.2)(rxjs@7.8.2)
       '@nestjs/platform-express':
-        specifier: ^12.6.3
-        version: 12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.6.3)(rxjs@7.8.2)
+        specifier: ^12.7.0
+        version: 12.7.0(@nestjs/common@12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.7.0)(rxjs@7.8.2)
       '@temporalio/activity':
         specifier: ^1.28.0
         version: 1.28.0(long@5.3.2)(protobufjs@8.8.1)
@@ -742,14 +742,14 @@ importers:
         specifier: workspace:*
         version: link:../../packages/module-template
       '@nestjs/common':
-        specifier: ^12.6.3
-        version: 12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)
+        specifier: ^12.7.0
+        version: 12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2)
       '@nestjs/core':
-        specifier: ^12.6.3
-        version: 12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@12.6.3)(reflect-metadata@0.2.2)(rxjs@7.8.2)
+        specifier: ^12.7.0
+        version: 12.7.0(@nestjs/common@12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@12.7.0)(reflect-metadata@0.2.2)(rxjs@7.8.2)
       '@nestjs/platform-express':
-        specifier: ^12.6.3
-        version: 12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.6.3)(rxjs@7.8.2)
+        specifier: ^12.7.0
+        version: 12.7.0(@nestjs/common@12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.7.0)(rxjs@7.8.2)
       nats:
         specifier: ^2.29.3
         version: 2.29.3
@@ -794,14 +794,14 @@ importers:
         specifier: workspace:*
         version: link:../../packages/module-template
       '@nestjs/common':
-        specifier: ^12.6.3
-        version: 12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)
+        specifier: ^12.7.0
+        version: 12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2)
       '@nestjs/core':
-        specifier: ^12.6.3
-        version: 12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@12.6.3)(reflect-metadata@0.2.2)(rxjs@7.8.2)
+        specifier: ^12.7.0
+        version: 12.7.0(@nestjs/common@12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@12.7.0)(reflect-metadata@0.2.2)(rxjs@7.8.2)
       '@nestjs/platform-express':
-        specifier: ^12.6.3
-        version: 12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.6.3)(rxjs@7.8.2)
+        specifier: ^12.7.0
+        version: 12.7.0(@nestjs/common@12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.7.0)(rxjs@7.8.2)
       pg:
         specifier: ^8.16.3
         version: 8.23.1
@@ -1139,8 +1139,8 @@ packages:
     resolution: {integrity: sha512-xqDajHAAOjklW5UtWzFd9vSmlQ16+emgGi0HsyDQFGRQWZ/GjuwCoYGC3PnHxspmOR+HJBzDIOkMxNq/VvC98w==}
     engines: {node: ^22.18.0 || >=24.11.0}
 
-  '@babel/core@8.1.8':
-    resolution: {integrity: sha512-OjxntTfWAy184nySj9rZPkN3XqW2VAN9E9r1dvla61+HMUiPMlOrl8mN59i22MoFAVooE20rnZrezM8JGpI2mA==}
+  '@babel/core@8.1.9':
+    resolution: {integrity: sha512-O6KiOenOU86KVgv+93zq8QKLvg1pljxWHMApSi2wdWC7ZV4Mgt/v7htasbYWsBh4OMLCNVQqgJX5ALYl93l68g==}
     engines: {node: ^22.18.0 || >=24.11.0}
 
   '@babel/generator@7.29.14':
@@ -1151,8 +1151,8 @@ packages:
     resolution: {integrity: sha512-tAjURz1NaCZGtdG3hB6gjaIeTVo4XFD4TnbqIEneADVJ1Jpt2NxhPBAjbhius8ulUG5b/P2b56ec1ClJZa2aBQ==}
     engines: {node: ^22.18.0 || >=24.11.0}
 
-  '@babel/generator@8.1.8':
-    resolution: {integrity: sha512-cc0SiuGKgdSOW4Mi8RUg2Z7LOwP+ZF+eBKb4C1gfHH+GPxYNLdyV6rjnDycX/t7pcaf08WUxFaUgPxOUc8TEKg==}
+  '@babel/generator@8.1.9':
+    resolution: {integrity: sha512-Xifz+mfkJT1FhZ2H5UhimkjQ1vn97uJPaKWL5UQcm7EIHFzIOiO39xuhjAS58oe/nT0xvNs96+B2rbuQ/Ydiqg==}
     engines: {node: ^22.18.0 || >=24.11.0}
 
   '@babel/helper-annotate-as-pure@7.29.7':
@@ -1299,8 +1299,8 @@ packages:
     engines: {node: '>=6.0.0'}
     hasBin: true
 
-  '@babel/parser@7.29.20':
-    resolution: {integrity: sha512-hp/uLQa2Si2A8J2gOh0q6rWHuJq3krhqPS9NiTUKj4VNZrnvNd+Dicy+Ot0uJTVKc63XLZnny0Rg9KdUZLvHKQ==}
+  '@babel/parser@7.29.21':
+    resolution: {integrity: sha512-PBD4t1z/yythmTKxpfqMBzoILri96GfWiGk/oB9N6D9dRdX+8MRgv7SWuS2JKGMgqzPv8OmCRjQndxa0y9km7Q==}
     engines: {node: '>=6.0.0'}
     hasBin: true
 
@@ -1309,8 +1309,8 @@ packages:
     engines: {node: ^22.18.0 || >=24.11.0}
     hasBin: true
 
-  '@babel/parser@8.1.8':
-    resolution: {integrity: sha512-vkFZwndN5f1M+pAPAYVqZo8G00Sc4UA3YnHfPbv5yKAgyPq6PwmDnX/W16/7cW3/p52EF1S6aoh+Ex8oSEGo3w==}
+  '@babel/parser@8.1.9':
+    resolution: {integrity: sha512-TzWdWYNtpmAFzJ/CVivK0FpOSUuh0DpYrPYFPp7jFv3TzNEmPJwLDtPXLx/4owCcQPQTdvIFJDRIl6Xpf5fmXw==}
     engines: {node: ^22.18.0 || >=24.11.0}
     hasBin: true
 
@@ -2401,8 +2401,8 @@ packages:
     resolution: {integrity: sha512-j37dj/h6p6pots1L7pLPPNuABEEu9WP4OYg9pW1g+nYG331j0+3canE9OagtYdytYvdSAMG+2fKU5cxep6LgjA==}
     engines: {node: '>=22.12.0'}
 
-  '@nestjs/common@12.6.3':
-    resolution: {integrity: sha512-JRVLUHcammshqrMzWBNRsGNkHUM6H7HG3dTlye60F67HogVJE3zKYs/6rtTljL68prerKqB0sinh6M9Ch8MyIQ==}
+  '@nestjs/common@12.7.0':
+    resolution: {integrity: sha512-V7EzM69SjClol6kPrnq/u3RlDQoq6aQUN4iWIuqoZQ/CxX9LRrGLyQYPDHCleI2Jts8f2/T7Wph1cU3FQ3/dnQ==}
     peerDependencies:
       class-transformer: '>=0.4.1'
       class-validator: '>=0.13.2'
@@ -2414,8 +2414,8 @@ packages:
       class-validator:
         optional: true
 
-  '@nestjs/core@12.6.3':
-    resolution: {integrity: sha512-q5wtXasSuBAlBbnNk542nvTZylTV5ew30hxNpzjbB4eA3kKjbHq+LBiNgSOjlin5gWE1f1C56Q8SI9qyU4XOKQ==}
+  '@nestjs/core@12.7.0':
+    resolution: {integrity: sha512-QTbbA0H6XOUuGMfL/egSbH3na+c7PrwOcfvg4yHftACrjI3n7pirRymblwyS3/XvZuc+dzW/+wTwAAQj9DfbOg==}
     engines: {node: '>= 20'}
     peerDependencies:
       '@nestjs/common': ^12.0.0
@@ -2432,8 +2432,8 @@ packages:
       '@nestjs/websockets':
         optional: true
 
-  '@nestjs/platform-express@12.6.3':
-    resolution: {integrity: sha512-lvyUZbtp8VC7sksQHcUkLWJRlxyGvlYFptwZvQXcBw9r85MeX3XAJO/4ETQzFP4atxTIJ9qcT8prMESjmYv3xQ==}
+  '@nestjs/platform-express@12.7.0':
+    resolution: {integrity: sha512-jbJMEcDWY7Ju1Aade0SrQq2iDC7/nAjnbjmB6AspFGq42NDGiWFSLtiiewdNGmc+d9yq+nqiewQ99aCgLPdzOA==}
     peerDependencies:
       '@nestjs/common': ^12.0.0
       '@nestjs/core': ^12.0.0
@@ -3222,8 +3222,8 @@ packages:
     resolution: {integrity: sha512-EuqSyHdOXN61cc5/rsW6uUn1TJZJGZr56jlkUbsLwVJ6uHgvwQyFkYfOCf+zzPFAYjftPk1WeJnEhpLVvzbm1A==}
     engines: {node: '>=18'}
 
-  '@tokenizer/token@0.3.0':
-    resolution: {integrity: sha512-OvjF+z51L3ov0OyAU0duzsYuvO01PH7x4t6DJx+guahgTnBHkhJdG7soQeTSFLWN3efnHyibZ4Z8l2EuWwJN3A==}
+  '@tokenizer/token@1.0.0':
+    resolution: {integrity: sha512-Tjk9lFJpKHumVDx+AnOG4JZcdIiD2gbuJxDxaaS+5RJc3uM7vlxrH8UxTMehO1wg6JARkcohRqaECQ3vyw39gw==}
 
   '@tsconfig/node10@1.0.14':
     resolution: {integrity: sha512-UzoEnKAHteIy/qT3dM0eyyviwfJzEDnrLKALKCvu0ToklMLgiDW5waEu/0Pl+6w4nBxGIaUskiFg7NzvQpPs0g==}
@@ -6019,8 +6019,8 @@ packages:
     resolution: {integrity: sha512-U4N8FgzmWxc8k1VH8Kr6lQg18U7Fjvby6wXHVRX/ZZ7IwWbRMgrRbP0Wrb5q5NVinryp4SQampHKdvtecItxUg==}
     engines: {node: 20 || >=22}
 
-  lru-cache@11.6.0:
-    resolution: {integrity: sha512-YkzBl7mf6lJnQyG73hQg/cP4ScPVne3glI5MWlBRdHawpugolNHSQE6hQQ98JhSLldiMpC0JC38DUgZsKqXrDQ==}
+  lru-cache@11.6.2:
+    resolution: {integrity: sha512-dc+TJW5SVJQK/tHLKO5WjtqdXQi0VJkBrBHAqC14pcPGlVO1XT5XXv7YhXJfJD+vz6ZLtALz4DHgoj7CfSkLBw==}
     engines: {node: 20 || >=22}
 
   lru-cache@5.1.1:
@@ -6974,6 +6974,10 @@ packages:
     resolution: {integrity: sha512-jd3COkaKVgGUW+ZHyEHCG9bH7RoaaiWuMgzsIBjUMVjLAaWGWpoUAVwljVvBHxRu/2qEHnadLGZrkutYUBPQJA==}
     engines: {node: '>=0.6'}
 
+  qs@6.17.2:
+    resolution: {integrity: sha512-bvpC1/FAyCs9N4zOou5SfKHfyzEnDadNuspMmBKFU7enxU6Mx2DMtDhXavBs2G3SC1SpyDhJkOk5InIIMMEksw==}
+    engines: {node: '>=0.6'}
+
   queue-microtask@1.2.3:
     resolution: {integrity: sha512-NuaNSa6flKT5JaSYQzJok04JzTL1CA6aGhv5rfLW3PgqA+M2ChpZQnAC8h8i4ZFkBS8X5RqkDBHA7r4hej3K9A==}
 
@@ -7495,8 +7499,8 @@ packages:
   strnum@2.5.1:
     resolution: {integrity: sha512-UM4nTLWzQiDBseVxUGxN0wJzIk0UU89Qi7pKXz9qISo+lhviJikTuikBsK/oFRlpvYHvSdz0TVoLyQ+sEpYwxA==}
 
-  strtok3@10.8.0:
-    resolution: {integrity: sha512-e6bW3fD6V01DPmcbLfNtn0cjsiHvTKS/hivgbzqYMfHb/nLes4QQ0H5QBxlkPQayF4xv08AvlSgptGwN86Eemw==}
+  strtok3@10.10.1:
+    resolution: {integrity: sha512-uuXU2KlNtsS0DzVX2XrWkinJexA8aKUORvf4h1sbejC8YB572RgXo5iwo3hK/io/dEp77eR2101wHZF3Tm2z9A==}
     engines: {node: '>=18'}
 
   stylis@4.4.0:
@@ -7617,8 +7621,8 @@ packages:
     resolution: {integrity: sha512-o5sSPKEkg/DIQNmH43V0/uerLrpzVedkUh8tGNvaeXpfpuwjKenlSox/2O/BTlZUtEe+JG7s5YhEz608PlAHRA==}
     engines: {node: '>=0.6'}
 
-  token-types@6.2.0:
-    resolution: {integrity: sha512-s9euYHM//T3loJtbNUYdbAzsMlvKBeRS+XCLFy+UGosMQH19Hwjap5k19i4PPAEJJBsVIpMpVTxl4fIqCuNfUg==}
+  token-types@6.2.1:
+    resolution: {integrity: sha512-FxXI5//am2o0yQYSKpBU+suNWz6sQOL4Mtx8joVCQ506nnf8V/S/l+9iSH2FwDLK4EyHHf0eVv6U3P6okpKWdw==}
     engines: {node: '>=14.16'}
 
   tough-cookie@6.1.1:
@@ -8942,13 +8946,13 @@ snapshots:
       obug: 3.0.0
       verkit: 0.5.0
 
-  '@babel/core@8.1.8':
+  '@babel/core@8.1.9':
     dependencies:
       '@babel/code-frame': 8.1.8
-      '@babel/generator': 8.1.8
+      '@babel/generator': 8.1.9
       '@babel/helper-compilation-targets': 8.1.5
       '@babel/helpers': 8.1.8
-      '@babel/parser': 8.1.8
+      '@babel/parser': 8.1.9
       '@babel/template': 8.1.5
       '@babel/traverse': 8.1.8
       '@babel/types': 8.1.8
@@ -8980,9 +8984,9 @@ snapshots:
       '@types/jsesc': 2.5.1
       jsesc: 3.1.0
 
-  '@babel/generator@8.1.8':
+  '@babel/generator@8.1.9':
     dependencies:
-      '@babel/parser': 8.1.8
+      '@babel/parser': 8.1.9
       '@babel/types': 8.1.8
       '@jridgewell/gen-mapping': 0.4.0-beta.0
       '@jridgewell/trace-mapping': 0.3.31
@@ -9162,7 +9166,7 @@ snapshots:
     dependencies:
       '@babel/types': 7.29.14
 
-  '@babel/parser@7.29.20':
+  '@babel/parser@7.29.21':
     dependencies:
       '@babel/types': 7.29.20
     optional: true
@@ -9171,7 +9175,7 @@ snapshots:
     dependencies:
       '@babel/types': 8.1.3
 
-  '@babel/parser@8.1.8':
+  '@babel/parser@8.1.9':
     dependencies:
       '@babel/types': 8.1.8
     optional: true
@@ -9717,7 +9721,7 @@ snapshots:
   '@babel/template@8.1.5':
     dependencies:
       '@babel/code-frame': 8.1.8
-      '@babel/parser': 8.1.8
+      '@babel/parser': 8.1.9
       '@babel/types': 8.1.8
     optional: true
 
@@ -9746,9 +9750,9 @@ snapshots:
   '@babel/traverse@8.1.8':
     dependencies:
       '@babel/code-frame': 8.1.8
-      '@babel/generator': 8.1.8
+      '@babel/generator': 8.1.9
       '@babel/helper-globals': 8.1.7
-      '@babel/parser': 8.1.8
+      '@babel/parser': 8.1.9
       '@babel/template': 8.1.5
       '@babel/types': 8.1.8
       obug: 3.0.0
@@ -10368,7 +10372,7 @@ snapshots:
     dependencies:
       '@chevrotain/types': 13.2.0
 
-  '@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)':
+  '@nestjs/common@12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2)':
     dependencies:
       '@standard-schema/spec': 1.1.0
       file-type: 22.3.0
@@ -10381,9 +10385,10 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@nestjs/core@12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@12.6.3)(reflect-metadata@0.2.2)(rxjs@7.8.2)':
+  '@nestjs/core@12.7.0(@nestjs/common@12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@12.7.0)(reflect-metadata@0.2.2)(rxjs@7.8.2)':
     dependencies:
-      '@nestjs/common': 12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)
+      '@nestjs/common': 12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2)
+      '@standard-schema/spec': 1.1.0
       fast-safe-stringify: 2.1.1
       iterare: 1.2.1
       path-to-regexp: 8.4.2
@@ -10392,12 +10397,12 @@ snapshots:
       tslib: 2.9.1
       uid: 2.0.2
     optionalDependencies:
-      '@nestjs/platform-express': 12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.6.3)(rxjs@7.8.2)
+      '@nestjs/platform-express': 12.7.0(@nestjs/common@12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.7.0)(rxjs@7.8.2)
 
-  '@nestjs/platform-express@12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.6.3)(rxjs@7.8.2)':
+  '@nestjs/platform-express@12.7.0(@nestjs/common@12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.7.0)(rxjs@7.8.2)':
     dependencies:
-      '@nestjs/common': 12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2)
-      '@nestjs/core': 12.6.3(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@12.6.3)(reflect-metadata@0.2.2)(rxjs@7.8.2)
+      '@nestjs/common': 12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2)
+      '@nestjs/core': 12.7.0(@nestjs/common@12.7.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@12.7.0)(reflect-metadata@0.2.2)(rxjs@7.8.2)
       cors: 2.8.6
       express: 5.3.0
       multer: 2.5.0
@@ -11670,12 +11675,12 @@ snapshots:
   '@tokenizer/inflate@0.6.1':
     dependencies:
       debug: 4.4.3
-      strtok3: 10.8.0
-      token-types: 6.2.0
+      strtok3: 10.10.1
+      token-types: 6.2.1
     transitivePeerDependencies:
       - supports-color
 
-  '@tokenizer/token@0.3.0': {}
+  '@tokenizer/token@1.0.0': {}
 
   '@tsconfig/node10@1.0.14': {}
 
@@ -11694,7 +11699,7 @@ snapshots:
 
   '@types/babel__core@7.20.5':
     dependencies:
-      '@babel/parser': 7.29.20
+      '@babel/parser': 7.29.21
       '@babel/types': 7.29.20
       '@types/babel__generator': 7.27.1
       '@types/babel__template': 7.4.4
@@ -11708,7 +11713,7 @@ snapshots:
 
   '@types/babel__template@7.4.4':
     dependencies:
-      '@babel/parser': 7.29.20
+      '@babel/parser': 7.29.21
       '@babel/types': 7.29.20
     optional: true
 
@@ -12056,7 +12061,7 @@ snapshots:
 
   '@vitest/coverage-istanbul@4.1.12(vitest@4.1.12)':
     dependencies:
-      '@babel/core': 8.1.8
+      '@babel/core': 8.1.9
       '@istanbuljs/schema': 0.1.6
       '@jridgewell/gen-mapping': 0.3.13
       '@jridgewell/trace-mapping': 0.3.31
@@ -13586,7 +13591,7 @@ snapshots:
       once: 1.4.0
       parseurl: 1.3.3
       proxy-addr: 2.0.8
-      qs: 6.17.1
+      qs: 6.17.2
       range-parser: 1.3.0
       router: 2.3.0
       send: 1.2.1
@@ -13672,8 +13677,8 @@ snapshots:
   file-type@22.3.0:
     dependencies:
       '@tokenizer/inflate': 0.6.1
-      strtok3: 10.8.0
-      token-types: 6.2.0
+      strtok3: 10.10.1
+      token-types: 6.2.1
       uint8array-extras: 1.6.0
     transitivePeerDependencies:
       - supports-color
@@ -14405,7 +14410,7 @@ snapshots:
       decimal.js: 10.6.0
       html-encoding-sniffer: 7.0.0
       is-potential-custom-element-name: 1.0.1
-      lru-cache: 11.6.0
+      lru-cache: 11.6.2
       parse5: 8.1.1
       parse5-parser-stream: 8.1.1
       saxes: 6.0.0
@@ -14672,7 +14677,7 @@ snapshots:
 
   lru-cache@11.5.3: {}
 
-  lru-cache@11.6.0:
+  lru-cache@11.6.2:
     optional: true
 
   lru-cache@5.1.1:
@@ -15561,6 +15566,11 @@ snapshots:
       es-define-property: 1.0.1
       side-channel: 1.1.1
 
+  qs@6.17.2:
+    dependencies:
+      es-define-property: 1.0.1
+      side-channel: 1.1.1
+
   queue-microtask@1.2.3: {}
 
   quick-format-unescaped@4.0.4: {}
@@ -16194,9 +16204,9 @@ snapshots:
     dependencies:
       anynum: 1.0.1
 
-  strtok3@10.8.0:
+  strtok3@10.10.1:
     dependencies:
-      '@tokenizer/token': 0.3.0
+      '@tokenizer/token': 1.0.0
 
   stylis@4.4.0: {}
 
@@ -16316,10 +16326,10 @@ snapshots:
 
   toidentifier@1.0.1: {}
 
-  token-types@6.2.0:
+  token-types@6.2.1:
     dependencies:
       '@borewit/text-codec': 0.2.3
-      '@tokenizer/token': 0.3.0
+      '@tokenizer/token': 1.0.0
       ieee754: 1.2.1
 
   tough-cookie@6.1.1:
@@ -16577,7 +16587,7 @@ snapshots:
   url@0.11.4:
     dependencies:
       punycode: 1.4.1
-      qs: 6.17.1
+      qs: 6.17.2
 
   util-deprecate@1.0.2: {}
 

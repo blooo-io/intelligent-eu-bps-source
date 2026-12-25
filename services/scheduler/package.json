@@ -21,7 +21,7 @@
     "@nestjs/core": "^12.7.6",
     "@nestjs/platform-express": "^12.7.6",
     "@temporalio/activity": "^1.28.0",
-    "@temporalio/client": "^1.26.0",
+    "@temporalio/client": "^1.28.0",
     "@temporalio/worker": "^1.26.0",
     "@temporalio/workflow": "^1.28.0",
     "pg": "^8.16.3",

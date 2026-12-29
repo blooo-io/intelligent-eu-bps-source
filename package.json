@@ -21,7 +21,7 @@
     "@redocly/cli": "^2.99.0",
     "@stoplight/prism-cli": "^5.14.2",
     "@stoplight/spectral-cli": "^6.17.1",
-    "ajv": "^8.17.1",
+    "ajv": "^8.21.0",
     "ajv-formats": "^3.0.1",
     "openapi-typescript": "7",
     "@playwright/test": "1.66.1"
